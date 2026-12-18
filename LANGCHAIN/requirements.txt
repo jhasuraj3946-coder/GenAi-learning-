@@ -1,0 +1,29 @@
+# LANGCHAIN CORE
+langchain
+langchain-core
+
+# OPENAI INTEGRATION
+langchain-openai
+openai
+
+# ANTHROPIC INTEGRATION
+langchain-anthropic
+
+# GOOGLE GEMINI INTEGRATION
+langchain-google-genai
+google-generativeai
+
+# HUGGING FACE INTEGRATION
+langchain-huggingface
+transformers
+huggingface-hub
+
+# ENVIRONMENT VARIABLE MANAGEMENT
+python-dotenv
+
+# MACHINE LEARNING UTILITIES
+numpy
+scikit-learn
+
+# EMBEDDING MODELS
+sentence-transformers
